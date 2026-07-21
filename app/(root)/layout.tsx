@@ -1,6 +1,6 @@
 import { ClerkProvider } from "@clerk/nextjs"
+import IconProvider from "../../components/provider/IconProvider"
 import "../globals.css";
-import { IconContext } from "react-icons/lib";
 
 export const metadata = {
   title: 'Apprent',
@@ -20,7 +20,7 @@ export default function RootLayout({
         lang="en"
         className={`h-full antialiased scroll-smooth`}
       >
-        <body className="min-h-full flex flex-col"><IconContext.Provider value={{ color: "blue", size: "1.5em" }}>{children}</IconContext.Provider></body>
+        <body className="min-h-full flex flex-col"><IconProvider>{children}</IconProvider></body>
       </html>
     </ClerkProvider>
   );
